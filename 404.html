@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Amberwick Coffee &amp; Bakery</title>
+  <meta name="description" content="This page was not found on the Amberwick Coffee &amp; Bakery demo site.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F6EFE4">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Nunito+Sans:ital,opsz,wght@0,6..12,400..700;1,6..12,400..700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-bar">Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Amberwick Coffee &amp; Bakery is a fictional business.</div>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Amberwick Coffee &amp; Bakery home">
+        <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="8" fill="#F6EFE4" stroke="#2A1A12" stroke-width="1.15"/>
+        <path d="M16.1 5.2c2.1 2.8 2.5 4.5 1.1 6.1-1 1.1-2.6.8-2.6-.7 0-1.2.6-2.3 1.5-5.4z" fill="#C45C32"/>
+        <path d="M9.2 14.6h11.2c.6 0 1 .5 1 1.1v4.2a5.6 5.6 0 0 1-11.2 0v-4.2c0-.6.5-1.1 1-1.1z" fill="none" stroke="#2A1A12" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M21.6 16.4h1.7A2.55 2.55 0 0 1 25.9 19a2.55 2.55 0 0 1-2.6 2.5h-1.6" fill="none" stroke="#2A1A12" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M10.2 26.4h11.6" stroke="#9A3F1E" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+        <span class="wordmark">Amberwick<small>Coffee &amp; Bakery</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span>Menu</button>
+      <nav id="menu" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">Our beans</a>
+        <a href="visit.html">Visit</a>
+        <a class="nav-cta" data-open-order href="#order">Order ahead</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="not-found">
+    <div class="wrap">
+      <p class="eyebrow">404</p>
+      <h1>This page has gone the way of the last croissant.</h1>
+      <p class="lead" style="margin-inline:auto">We can’t find that address. Try the menu, or come back to the shop.</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn primary" href="index.html">Back to home</a>
+        <a class="btn ghost" href="menu.html">See the menu</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap legal">
+      <p>Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Amberwick Coffee &amp; Bakery is a fictional business.</p>
+    </div>
+  </footer>
+  <dialog id="order-dialog" aria-labelledby="order-title">
+    <h2 id="order-title">Online ordering</h2>
+    <p>This is a placeholder for an online-order button. A live shop could connect this to a service such as Square, Toast, or a custom form.</p>
+    <p>Nothing was ordered, and no payment was taken.</p>
+    <button class="btn primary" type="button" id="order-dialog-close">Close</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
