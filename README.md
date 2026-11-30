@@ -31,7 +31,7 @@ Preview locally: `python3 -m http.server 8982` then open http://127.0.0.1:8982/
 - **Colors:** change the CSS variables at the top of `styles.css` (`--cream`, `--espresso`, `--terracotta`, and the rest).
 - **Copy and hours:** edit the HTML page where the text appears. Hours are marked “Sample hours” on Home and Visit.
 - **Menu and prices:** edit the lists in `menu.html`. Keep the “Sample menu and prices for this demo” notice unless a live client has confirmed real prices.
-- **Address, phone, email:** replace `48 Millstone Lane`, `(555) 0104`, and `hello@amberwick.example.com` on `visit.html` and in the footer of every page. Phone is a `tel:+15550104` link.
+- **Address, phone, email:** replace `48 Millstone Lane`, `(555) 555-0104`, and `hello@amberwick.example.com` on `visit.html` and in the footer of every page. Phone is a `tel:+15555550104` link.
 - **Photos:** replace files in `images/` (keep the same filenames, or update the `src` attributes). Prefer compressed WebP.
 - **Contact and newsletter forms:** they are static. `script.js` shows a sample confirmation and sends nothing. Connect a form service before a real launch.
 - **“Order ahead” button:** opens a placeholder dialog. Point it at a real ordering tool when there is one.
